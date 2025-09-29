@@ -1,0 +1,489 @@
+// Bloque 1 - Ejercicio 1: Contar caracteres de una palabra
+let palabra1 = "Manzana";
+console.log("La palabra tiene " + palabra1.length + " letras.");
+
+// Bloque 1 - Ejercicio 2: Contar apariciones de una letra específica
+let texto2 = "Me encanta el café";
+let letra2 = "e";
+let contador2 = 0;
+for (let i = 0; i < texto2.length; i++) {
+  if (texto2[i].toLowerCase() === letra2) {
+    contador2++;
+  }
+}
+console.log("La letra '" + letra2 + "' aparece " + contador2 + " veces.");
+
+// Bloque 1 - Ejercicio 3: Invertir un texto
+let texto3 = "Quito";
+let invertido3 = "";
+for (let i = texto3.length - 1; i >= 0; i--) {
+  invertido3 += texto3[i];
+}
+console.log("Invertido: " + invertido3);
+
+// Bloque 1 - Ejercicio 4: Comparar longitudes de cadenas
+let cad41 = "García";
+let cad42 = "Pérez";
+if (cad41.length > cad42.length) {
+  console.log("El apellido '" + cad41 + "' tiene más letras.");
+} else if (cad42.length > cad41.length) {
+  console.log("El apellido '" + cad42 + "' tiene más letras.");
+} else {
+  console.log("Ambos tienen la misma cantidad de letras.");
+}
+
+// Bloque 1 - Ejercicio 5: Iniciales de un nombre completo
+let nombre5 = "Ana María Torres";
+let partes5 = nombre5.split(" ");
+let iniciales5 = "";
+for (let i = 0; i < partes5.length; i++) {
+  iniciales5 += partes5[i][0].toUpperCase() + ".";
+}
+console.log(iniciales5);
+
+// Bloque 1 - Ejercicio 6: Reemplazo de caracteres
+let texto6 = "Programador";
+let reemplazo6 = "";
+for (let i = 0; i < texto6.length; i++) {
+  if (texto6[i].toLowerCase() === "o") {
+    reemplazo6 += "#";
+  } else {
+    reemplazo6 += texto6[i];
+  }
+}
+console.log(reemplazo6);
+
+// Bloque 1 - Ejercicio 7: Palabra palíndroma
+let palabra7 = "radar";
+let invertida7 = "";
+for (let i = palabra7.length - 1; i >= 0; i--) {
+  invertida7 += palabra7[i];
+}
+if (palabra7 === invertida7) {
+  console.log("La palabra '" + palabra7 + "' es un palíndromo.");
+} else {
+  console.log("La palabra '" + palabra7 + "' no es un palíndromo.");
+}
+
+// Bloque 1 - Ejercicio 8: Frase con mayor cantidad de caracteres
+let f81 = "Me gusta el fútbol";
+let f82 = "Prefiero el baloncesto";
+if (f81.length > f82.length) {
+  console.log("La frase '" + f81 + "' tiene más caracteres.");
+} else {
+  console.log("La frase '" + f82 + "' tiene más caracteres.");
+}
+
+// Bloque 1 - Ejercicio 9: Contar apariciones de un carácter elegido
+let texto9 = "Examen de programación";
+let caracter9 = "m";
+let contador9 = 0;
+for (let i = 0; i < texto9.length; i++) {
+  if (texto9[i].toLowerCase() === caracter9) {
+    contador9++;
+  }
+}
+console.log("La letra '" + caracter9 + "' aparece " + contador9 + " veces.");
+
+// Bloque 1 - Ejercicio 10: Dividir oración en palabras
+let oracion10 = "Me gusta aprender programación";
+let palabras10 = oracion10.split(" ");
+for (let i = 0; i < palabras10.length; i++) {
+  console.log(palabras10[i]);
+}
+// ===============================
+// Bloque 2 - Ejercicio 1
+// Contar caracteres de varias palabras
+// ===============================
+let palabras1 = ["Manzana", "Pera", "Sandía"];
+for (let i = 0; i < palabras1.length; i++) {
+  console.log(palabras1[i] + " tiene " + palabras1[i].length + " letras.");
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 2
+// Contar apariciones de una letra en varias frases
+// ===============================
+let frases30 = ["Me encanta el café", "Estudio programación"];
+let a = "a";
+for (let i = 0; i < frases30.length; i++) {
+  let contador = 0;
+  for (let j = 0; j < frases2[i].length; j++) {
+    if (frases30[i][j].toLowerCase() === letraa) {
+      contador++;
+    }
+  }
+  console.log("En la frase " + (i + 1) + ", la letra '" + letra2 + "' aparece " + contador + " veces.");
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 3
+// Invertir varios textos
+// ===============================
+let textos3 = ["Quito", "Lima"];
+for (let i = 0; i < textos3.length; i++) {
+  let invertido = "";
+  for (let j = textos3[i].length - 1; j >= 0; j--) {
+    invertido += textos3[i][j];
+  }
+  console.log(textos3[i] + " → " + invertido);
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 4
+// Comparar longitudes de pares de palabras en arreglo
+// ===============================
+let pares4 = [["García", "Pérez"], ["Lopez", "Ramirez"]];
+for (let i = 0; i < pares4.length; i++) {
+  let p1 = pares4[i][0];
+  let p2 = pares4[i][1];
+  if (p1.length > p2.length) {
+    console.log(p1 + " tiene más letras que " + p2);
+  } else if (p2.length > p1.length) {
+    console.log(p2 + " tiene más letras que " + p1);
+  } else {
+    console.log(p1 + " y " + p2 + " tienen la misma cantidad de letras.");
+  }
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 5
+// Iniciales de varios nombres completos
+// ===============================
+let nombres5 = ["Ana María Torres", "Juan Carlos Pérez"];
+for (let i = 0; i < nombres5.length; i++) {
+  let partes = nombres5[i].split(" ");
+  let iniciales = "";
+  for (let j = 0; j < partes.length; j++) {
+    iniciales += partes[j][0].toUpperCase() + ".";
+  }
+  console.log(nombres5[i] + " → " + iniciales);
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 6
+// Reemplazo de caracteres en varios textos
+// ===============================
+let textos6 = ["Programador", "Motor"];
+for (let i = 0; i < textos6.length; i++) {
+  let nuevo = "";
+  for (let j = 0; j < textos6[i].length; j++) {
+    if (textos6[i][j].toLowerCase() === "o") {
+      nuevo += "#";
+    } else {
+      nuevo += textos6[i][j];
+    }
+  }
+  console.log(nuevo);
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 7
+// Palíndromos en un arreglo
+// ===============================
+let palabras7 = ["radar", "oso", "casa"];
+for (let i = 0; i < palabras7.length; i++) {
+  let invertida = "";
+  for (let j = palabras7[i].length - 1; j >= 0; j--) {
+    invertida += palabras7[i][j];
+  }
+  if (palabras7[i] === invertida) {
+    console.log(palabras7[i] + " → es palíndromo");
+  } else {
+    console.log(palabras7[i] + " → no es palíndromo");
+  }
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 8
+// Frase con más caracteres en varios pares
+// ===============================
+let pares8 = [["Me gusta el fútbol", "Prefiero el baloncesto"], ["Hola", "Adiós"]];
+for (let i = 0; i < pares8.length; i++) {
+  let f1 = pares8[i][0];
+  let f2 = pares8[i][1];
+  if (f1.length > f2.length) {
+    console.log(f1 + " → más caracteres");
+  } else if (f2.length > f1.length) {
+    console.log(f2 + " → más caracteres");
+  } else {
+    console.log("Ambas frases tienen la misma cantidad de caracteres.");
+  }
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 9
+// Contar apariciones de un carácter en varios textos
+// ===============================
+let datos9 = [["Examen de programación", "m"], ["Hola mundo", "o"]];
+for (let i = 0; i < datos9.length; i++) {
+  let texto = datos9[i][0];
+  let letra = datos9[i][1];
+  let contador = 0;
+  for (let j = 0; j < texto.length; j++) {
+    if (texto[j].toLowerCase() === letra) {
+      contador++;
+    }
+  }
+  console.log("En el caso " + (i + 1) + ", la letra '" + letra + "' aparece " + contador + " veces.");
+}
+
+// ===============================
+// Bloque 2 - Ejercicio 10
+// Dividir varias oraciones en palabras
+// ===============================
+let oraciones10 = ["Me gusta aprender programación", "Hola mundo"];
+for (let i = 0; i < oraciones10.length; i++) {
+  let palabras = oraciones10[i].split(" ");
+  console.log("Oración " + (i + 1) + ": " + palabras.join(", "));
+}
+// ===============================
+// Bloque 3 - Ejercicio 17
+// Calcular el promedio de 5 números
+// ===============================
+let n1 = 5, n2 = 7, n3 = 9, n4 = 3, n5 = 6;
+let promedio = (n1 + n2 + n3 + n4 + n5) / 5;
+console.log("El promedio es " + promedio);
+
+// ===============================
+// Bloque 3 - Ejercicio 18
+// Contar cuántos de 5 números son impares
+// ===============================
+let a1 = 4, a2 = 7, a3 = 10, a4 = 3, a5 = 9;
+let impares = 0;
+if (a1 % 2 !== 0) impares++;
+if (a2 % 2 !== 0) impares++;
+if (a3 % 2 !== 0) impares++;
+if (a4 % 2 !== 0) impares++;
+if (a5 % 2 !== 0) impares++;
+console.log("Cantidad de impares: " + impares);
+
+// ===============================
+// Bloque 3 - Ejercicio 19
+// Calcular el número mayor de 4 números
+// ===============================
+let b1 = 12, b2 = 25, b3 = 8, b4 = 19;
+let mayor = b1;
+if (b2 > mayor) mayor = b2;
+if (b3 > mayor) mayor = b3;
+if (b4 > mayor) mayor = b4;
+console.log("El mayor es " + mayor);
+
+// ===============================
+// Bloque 3 - Ejercicio 20
+// Calcular el número menor de 4 números
+// ===============================
+let c1 = 12, c2 = 25, c3 = 8, c4 = 19;
+let menor = c1;
+if (c2 < menor) menor = c2;
+if (c3 < menor) menor = c3;
+if (c4 < menor) menor = c4;
+console.log("El menor es " + menor);
+
+// ===============================
+// Bloque 3 - Ejercicio 21
+// Calcular factorial de un número
+// ===============================
+let num = 5;
+let factorial = 1;
+for (let i = 1; i <= num; i++) {
+  factorial *= i;
+}
+console.log("El factorial de " + num + " es " + factorial);
+
+// ===============================
+// Bloque 3 - Ejercicio 22
+// Calcular suma de 5 números
+// ===============================
+let d1 = 2, d2 = 4, d3 = 6, d4 = 8, d5 = 10;
+let suma = d1 + d2 + d3 + d4 + d5;
+console.log("La suma es " + suma);
+
+// ===============================
+// Bloque 3 - Ejercicio 23
+// Calcular promedio de 3 calificaciones
+// ===============================
+let c1n = 18, c2n = 15, c3n = 20;
+let promedioNotas = (c1n + c2n + c3n) / 3;
+console.log("El promedio de notas es " + promedioNotas);
+
+// ===============================
+// Bloque 3 - Ejercicio 24
+// Determinar si un número es primo
+// ===============================
+let numero = 13;
+let esPrimo = true;
+if (numero <= 1) {
+  esPrimo = false;
+} else {
+  for (let i = 2; i < numero; i++) {
+    if (numero % i === 0) {
+      esPrimo = false;
+      break;
+    }
+  }
+}
+console.log(numero + (esPrimo ? " es primo" : " no es primo"));
+
+// ===============================
+// Bloque 3 - Ejercicio 25
+// Mostrar tabla de multiplicar de un número
+// ===============================
+let tabla = 7;
+for (let i = 1; i <= 10; i++) {
+  console.log(tabla + " x " + i + " = " + (tabla * i));
+}
+
+// ===============================
+// Bloque 3 - Ejercicio 26
+// Calcular potencia (base ^ exponente)
+// ===============================
+let base = 2, exponente = 5;
+let potencia = 1;
+for (let i = 1; i <= exponente; i++) {
+  potencia *= base;
+}
+console.log(base + " elevado a " + exponente + " es " + potencia);
+// ===============================
+// Bloque 4 - Ejercicio 17
+// Calcular el promedio de un arreglo de números
+// ===============================
+let numeros17 = [5, 7, 9, 3, 6];
+let suma17 = 0;
+for (let i = 0; i < numeros17.length; i++) {
+  suma17 += numeros17[i];
+}
+let promedio17 = suma17 / numeros17.length;
+console.log("El promedio es " + promedio17);
+
+// ===============================
+// Bloque 4 - Ejercicio 18
+// Contar cuántos son impares en un arreglo
+// ===============================
+let numeros18 = [4, 7, 10, 3, 9];
+let impares18 = 0;
+for (let i = 0; i < numeros18.length; i++) {
+  if (numeros18[i] % 2 !== 0) {
+    impares18++;
+  }
+}
+console.log("Cantidad de impares: " + impares18);
+
+// ===============================
+// Bloque 4 - Ejercicio 19
+// Encontrar el mayor de un arreglo
+// ===============================
+let numeros19 = [12, 25, 8, 19];
+let mayor19 = numeros19[0];
+for (let i = 1; i < numeros19.length; i++) {
+  if (numeros19[i] > mayor19) {
+    mayor19 = numeros19[i];
+  }
+}
+console.log("El mayor es " + mayor19);
+
+// ===============================
+// Bloque 4 - Ejercicio 20
+// Encontrar el menor de un arreglo
+// ===============================
+let numeros20 = [12, 25, 8, 19];
+let menor20 = numeros20[0];
+for (let i = 1; i < numeros20.length; i++) {
+  if (numeros20[i] < menor20) {
+    menor20 = numeros20[i];
+  }
+}
+console.log("El menor es " + menor20);
+
+// ===============================
+// Bloque 4 - Ejercicio 21
+// Calcular factorial de varios números en un arreglo
+// ===============================
+let numeros21 = [3, 5, 7];
+for (let i = 0; i < numeros21.length; i++) {
+  let n = numeros21[i];
+  let fact = 1;
+  for (let j = 1; j <= n; j++) {
+    fact *= j;
+  }
+  console.log("El factorial de " + n + " es " + fact);
+}
+
+// ===============================
+// Bloque 4 - Ejercicio 22
+// Calcular la suma de todos los números de un arreglo
+// ===============================
+let numeros22 = [2, 4, 6, 8, 10];
+let suma22 = 0;
+for (let i = 0; i < numeros22.length; i++) {
+  suma22 += numeros22[i];
+}
+console.log("La suma es " + suma22);
+
+// ===============================
+// Bloque 4 - Ejercicio 23
+// Calcular promedio de varios conjuntos de calificaciones
+// ===============================
+let grupos23 = [
+  [18, 15, 20],
+  [12, 14, 16]
+];
+for (let i = 0; i < grupos23.length; i++) {
+  let sumaNotas = 0;
+  for (let j = 0; j < grupos23[i].length; j++) {
+    sumaNotas += grupos23[i][j];
+  }
+  let promedio = sumaNotas / grupos23[i].length;
+  console.log("Promedio del grupo " + (i + 1) + ": " + promedio);
+}
+
+// ===============================
+// Bloque 4 - Ejercicio 24
+// Determinar si varios números en un arreglo son primos
+// ===============================
+let numeros24 = [13, 20, 7, 9];
+for (let i = 0; i < numeros24.length; i++) {
+  let n = numeros24[i];
+  let esPrimo = true;
+  if (n <= 1) {
+    esPrimo = false;
+  } else {
+    for (let j = 2; j < n; j++) {
+      if (n % j === 0) {
+        esPrimo = false;
+        break;
+      }
+    }
+  }
+  console.log(n + (esPrimo ? " es primo" : " no es primo"));
+}
+
+// ===============================
+// Bloque 4 - Ejercicio 25
+// Mostrar la tabla de multiplicar para varios números
+// ===============================
+let numeros25 = [3, 5];
+for (let i = 0; i < numeros25.length; i++) {
+  console.log("Tabla del " + numeros25[i]);
+  for (let j = 1; j <= 10; j++) {
+    console.log(numeros25[i] + " x " + j + " = " + (numeros25[i] * j));
+  }
+}
+
+// ===============================
+// Bloque 4 - Ejercicio 26
+// Calcular potencias de varios pares (base, exponente)
+// ===============================
+let pares26 = [
+  [2, 5],
+  [3, 4]
+];
+for (let i = 0; i < pares26.length; i++) {
+  let base = pares26[i][0];
+  let exponente = pares26[i][1];
+  let potencia = 1;
+  for (let j = 1; j <= exponente; j++) {
+    potencia *= base;
+  }
+  console.log(base + " ^ " + exponente + " = " + potencia);
+}
